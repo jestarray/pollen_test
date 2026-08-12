@@ -1,0 +1,5 @@
+src/compiled
+# src/*.html
+*.out
+publish
+compiled
